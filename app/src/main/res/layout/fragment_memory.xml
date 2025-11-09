@@ -33,13 +33,13 @@ android:padding="16dp">
         android:layout_height="wrap_content"
         android:hint="نوع الرائحة" />
 
-    <EditText
-        android:id="@+id/editTextMood"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:hint="المزاج" />
+        <EditText
+            android:id="@+id/editTextMood"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="المزاج" />
 
-</LinearLayout>
+    </LinearLayout>
 
 </FrameLayout>
 
